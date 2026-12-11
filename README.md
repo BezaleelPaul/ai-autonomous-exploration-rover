@@ -8,6 +8,11 @@ Low-cost academic proof-of-concept: ESP32-CAM (video) + Laptop (AI/vision/decisi
 
 > **📱 Mobile Companion App (Android)**: Available under [GitHub Releases](https://github.com/BezaleelPaul/ai-autonomous-exploration-rover/releases) as `airover-companion-*.apk`. Features QR code pairing, live telemetry HUD, camera controls, touch D-Pad, and hardware E-Stop.
 
+<p align="center">
+  <img src="360° Vision Self-Balancing Rover Infographic.png" width="49%" alt="360-degree vision rover" />
+  <img src="Compact 360° Self-Balancing Rover Infographic.png" width="49%" alt="Compact self-balancing rover" />
+</p>
+
 ## 1. Overview / Architecture
 See docs/architecture.md. Closed loop PERCEPTION→DECISION→SAFETY→CONTROL→FEEDBACK.
 Every autonomous command passes through SafetyManager; Arduino enforces its own stop.
